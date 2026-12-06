@@ -113,4 +113,16 @@
 |  |
 | ------- |
 | [1380-number-of-closed-islands](https://github.com/sagarjha0712/cpp-basics/tree/master/1380-number-of-closed-islands) |
+## String
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
