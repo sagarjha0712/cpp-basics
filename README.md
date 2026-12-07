@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/sagarjha0712/cpp-basics/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/sagarjha0712/cpp-basics/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/sagarjha0712/cpp-basics/tree/master/4084-maximize-sum-of-squares-of-digits) |
@@ -29,6 +30,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sagarjha0712/cpp-basics/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/sagarjha0712/cpp-basics/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
@@ -116,6 +118,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
