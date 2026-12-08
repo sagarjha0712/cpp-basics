@@ -16,9 +16,13 @@ public:
         }
         long result=0;
         while (i<n && isdigit(s[i])) {
-            result=result*10+(s[i]-'0');
-            if (result * sign >= INT_MAX) return INT_MAX;
-            if (result * sign <= INT_MIN) return INT_MIN;
+            int digit = s[i] - '0';
+
+            if (result > INT_MAX / 10 || (result == INT_MAX / 10 && digit > 7)) {
+                return (sign == 1) ? INT_MAX : INT_MIN;
+            }
+
+            result = result * 10 + digit;
 
             i++;
 
