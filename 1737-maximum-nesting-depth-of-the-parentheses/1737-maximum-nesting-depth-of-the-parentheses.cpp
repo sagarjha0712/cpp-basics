@@ -11,6 +11,7 @@ public:
             else if (ch=='(') {
                 count++;
                 maxCount=max(count,maxCount);
+                
             }else if (ch==')') {
                 count--;
             }
