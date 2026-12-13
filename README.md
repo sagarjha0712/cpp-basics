@@ -38,6 +38,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
 | [0075-sort-colors](https://github.com/sagarjha0712/cpp-basics/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/sagarjha0712/cpp-basics/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
@@ -93,6 +94,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0152-maximum-product-subarray) |
 ## Greedy
@@ -118,6 +120,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/sagarjha0712/cpp-basics/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
@@ -132,4 +135,8 @@
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
