@@ -1,13 +1,12 @@
 class Solution {
 private: 
-    bool isPalindrome(string& s,int l,int r) {
-        while (l<r) {
-            if (s[l]!=s[r] ) {return false;}
-            l++;
-            r--;
+    int expand(string& s,int l,int r) {
+        while (l>=0 && r<s.size() && s[l]==s[r]) {
+            l--;
+            r++;
             
         }
-        return true;
+        return r-l-1;
     }
 public:
     string longestPalindrome(string s) {
@@ -16,11 +15,13 @@ public:
         int st=0;
 
         for (int i=0;i<n;i++) {
-            for (int j=i;j<n;j++) {
-                if (j-i+1>maxLen && isPalindrome(s,i,j)) {
-                    maxLen=j-i+1;
-                    st=i;
-                }
+            int oddLen=expand(s,i,i);
+            int evenLen=expand(s,i,i+1);
+
+            int len=max(oddLen,evenLen);
+            if (len>maxLen) {
+                maxLen=len;
+                st=i-(len-1)/2;
             }
         }
 
