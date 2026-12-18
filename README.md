@@ -16,6 +16,7 @@
 |  |
 | ------- |
 | [0018-4sum](https://github.com/sagarjha0712/cpp-basics/tree/master/0018-4sum) |
+| [0035-search-insert-position](https://github.com/sagarjha0712/cpp-basics/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/sagarjha0712/cpp-basics/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0152-maximum-product-subarray) |
@@ -63,6 +64,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/sagarjha0712/cpp-basics/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/sagarjha0712/cpp-basics/tree/master/0493-reverse-pairs) |
 | [0792-binary-search](https://github.com/sagarjha0712/cpp-basics/tree/master/0792-binary-search) |
