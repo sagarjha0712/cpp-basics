@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/sagarjha0712/cpp-basics/tree/master/0050-powx-n) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/sagarjha0712/cpp-basics/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/sagarjha0712/cpp-basics/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/sagarjha0712/cpp-basics/tree/master/4084-maximize-sum-of-squares-of-digits) |
@@ -150,4 +151,8 @@
 |  |
 | ------- |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/sagarjha0712/cpp-basics/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
