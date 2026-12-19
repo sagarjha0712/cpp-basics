@@ -35,6 +35,7 @@
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sagarjha0712/cpp-basics/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
+| [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/sagarjha0712/cpp-basics/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/sagarjha0712/cpp-basics/tree/master/4080-smallest-missing-multiple-of-k) |
 ## Two Pointers
@@ -130,6 +131,7 @@
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
 ## Stack
 |  |
 | ------- |
@@ -144,4 +146,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
+## Counting
+|  |
+| ------- |
+| [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
