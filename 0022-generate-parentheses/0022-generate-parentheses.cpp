@@ -1,45 +1,24 @@
 class Solution {
 private:
 
-    bool isValid(string s) {
-        int balance=0;
-
-        for (char c:s) {
-            if (c=='(') {
-                balance++;
-            }else{
-                balance--;
-            }
-
-
-            if (balance <0) {
-                return false;
-            }
-        }
-        return balance==0;
-
-
-    }
-
-    void generate(int pos,int totalLen,string& s,vector<string>& ans) {
+    void generate(int open,int close,int totalLen,string& s,vector<string>& ans) {
         
-        if(pos==totalLen) {
-            if (isValid(s)) {
-                ans.push_back(s);
-            }else{
-                return;
-            }
+        if(s.size()==totalLen) {
+            ans.push_back(s);
 
             return;
         }
-        
-        s.push_back('(');
-        generate(pos+1,totalLen,s,ans);
-        s.pop_back();
+        if (open<totalLen/2) {
+            s.push_back('(');
+            generate(open+1,close,totalLen,s,ans);
+            s.pop_back();
+        }
 
-        s.push_back(')');
-        generate(pos+1,totalLen,s,ans);
-        s.pop_back();
+        if (close<open) {
+            s.push_back(')');
+            generate(open,close+1,totalLen,s,ans);
+            s.pop_back();
+        }
 
     }
 public:
@@ -50,7 +29,7 @@ public:
 
 
 
-        generate(0,2*n,s,ans);
+        generate(0,0,2*n,s,ans);
 
         return ans;
     }
