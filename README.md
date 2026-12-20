@@ -102,6 +102,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0152-maximum-product-subarray) |
 ## Greedy
@@ -130,6 +131,7 @@
 | [0005-longest-palindromic-substring](https://github.com/sagarjha0712/cpp-basics/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/sagarjha0712/cpp-basics/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
@@ -141,6 +143,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
@@ -155,4 +158,8 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sagarjha0712/cpp-basics/tree/master/0050-powx-n) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
