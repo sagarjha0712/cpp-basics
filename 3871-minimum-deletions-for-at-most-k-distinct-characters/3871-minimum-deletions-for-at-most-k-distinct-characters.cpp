@@ -2,34 +2,33 @@ class Solution {
 public:
     int minDeletion(string s, int k) {
         int n=s.size();
-        int ans=0;
-
-        unordered_map<char,int>mpp;
+        int freq[26]={0};
 
         for (char ch:s) {
-            mpp[ch]++;
+            freq[ch-'a']++;
         }
 
-        int size=mpp.size();
-
-        if (k>=size) {
-            return 0;
-        }else if (k<size) {
-            vector<int>freq;
-
-            for (auto [ch,count]:mpp) {
-                freq.push_back(count);
+        int distinct=0;
+        for (auto it:freq) {
+            if (it>0) {
+                distinct++;
             }
-            sort(freq.begin(),freq.end());
 
-            int m=size-k;
-            for (int i=0;i<m;i++) {
+        }
+
+        if (k>=distinct) return 0;
+
+        sort(freq, freq + 26);
+
+        int remove_count=distinct-k;
+        int ans=0;
+
+        for (int i=0;i<26 && remove_count>0;i++) {
+            if (freq[i]>0) {
                 ans+=freq[i];
+                remove_count--;
             }
         }
-
         return ans;
-
-        
     }
 };
