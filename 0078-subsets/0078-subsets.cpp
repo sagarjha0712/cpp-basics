@@ -1,19 +1,28 @@
 class Solution {
+private: void solve(int i,vector<int>& nums,vector<int>& current,vector<vector<int>>& ans) {
+
+    if (i==nums.size()) {
+        ans.push_back(current);
+        return;
+    }
+
+    current.push_back(nums[i]);
+    solve(i+1,nums,current,ans);
+    current.pop_back();
+
+    solve(i+1,nums,current,ans);
+
+}
 public:
     vector<vector<int>> subsets(vector<int>& nums) {
         int n=nums.size();
-        vector<vector<int>> current={{}};
+        vector<vector<int>> ans;
+        vector<int>current;
 
-        for (int num : nums) {
-            int size=current.size();
-            for (int i=0;i<size;i++) {
-                vector<int>subset=current[i];
-                subset.push_back(num);
-                current.push_back(subset);
-            }
-        }
+        solve(0,nums,current,ans);
 
-        return current;
+        
+        return ans;
         
     }
 };
