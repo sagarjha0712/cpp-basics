@@ -20,6 +20,7 @@
 | [0035-search-insert-position](https://github.com/sagarjha0712/cpp-basics/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/sagarjha0712/cpp-basics/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sagarjha0712/cpp-basics/tree/master/0078-subsets) |
 | [0152-maximum-product-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/sagarjha0712/cpp-basics/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sagarjha0712/cpp-basics/tree/master/0283-move-zeroes) |
@@ -170,4 +171,9 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/sagarjha0712/cpp-basics/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sagarjha0712/cpp-basics/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
