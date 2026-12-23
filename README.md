@@ -37,6 +37,7 @@
 | [0217-contains-duplicate](https://github.com/sagarjha0712/cpp-basics/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
+| [2340-total-appeal-of-a-string](https://github.com/sagarjha0712/cpp-basics/tree/master/2340-total-appeal-of-a-string) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/sagarjha0712/cpp-basics/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sagarjha0712/cpp-basics/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/sagarjha0712/cpp-basics/tree/master/4080-smallest-missing-multiple-of-k) |
@@ -107,6 +108,7 @@
 | [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0152-maximum-product-subarray) |
+| [2340-total-appeal-of-a-string](https://github.com/sagarjha0712/cpp-basics/tree/master/2340-total-appeal-of-a-string) |
 ## Greedy
 |  |
 | ------- |
@@ -138,6 +140,7 @@
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
+| [2340-total-appeal-of-a-string](https://github.com/sagarjha0712/cpp-basics/tree/master/2340-total-appeal-of-a-string) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sagarjha0712/cpp-basics/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
