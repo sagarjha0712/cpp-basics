@@ -7,6 +7,7 @@
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/sagarjha0712/cpp-basics/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/sagarjha0712/cpp-basics/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/sagarjha0712/cpp-basics/tree/master/0672-bulb-switcher-ii) |
 | [2050-count-good-numbers](https://github.com/sagarjha0712/cpp-basics/tree/master/2050-count-good-numbers) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/sagarjha0712/cpp-basics/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/sagarjha0712/cpp-basics/tree/master/3995-gcd-of-odd-and-even-sums) |
@@ -120,10 +121,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sagarjha0712/cpp-basics/tree/master/0672-bulb-switcher-ii) |
 | [1380-number-of-closed-islands](https://github.com/sagarjha0712/cpp-basics/tree/master/1380-number-of-closed-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sagarjha0712/cpp-basics/tree/master/0672-bulb-switcher-ii) |
 | [1380-number-of-closed-islands](https://github.com/sagarjha0712/cpp-basics/tree/master/1380-number-of-closed-islands) |
 ## Union-Find
 |  |
@@ -179,6 +182,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sagarjha0712/cpp-basics/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/sagarjha0712/cpp-basics/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
