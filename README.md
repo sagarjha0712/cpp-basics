@@ -34,6 +34,7 @@
 | [2210-find-target-indices-after-sorting-array](https://github.com/sagarjha0712/cpp-basics/tree/master/2210-find-target-indices-after-sorting-array) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/sagarjha0712/cpp-basics/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/sagarjha0712/cpp-basics/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/sagarjha0712/cpp-basics/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sagarjha0712/cpp-basics/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/sagarjha0712/cpp-basics/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -62,6 +64,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/sagarjha0712/cpp-basics/tree/master/2210-find-target-indices-after-sorting-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sagarjha0712/cpp-basics/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
@@ -187,4 +190,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sagarjha0712/cpp-basics/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
