@@ -12,6 +12,7 @@
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/sagarjha0712/cpp-basics/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/sagarjha0712/cpp-basics/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/sagarjha0712/cpp-basics/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4275-traffic-signal-color](https://github.com/sagarjha0712/cpp-basics/tree/master/4275-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -151,6 +152,7 @@
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
 | [2340-total-appeal-of-a-string](https://github.com/sagarjha0712/cpp-basics/tree/master/2340-total-appeal-of-a-string) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sagarjha0712/cpp-basics/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4275-traffic-signal-color](https://github.com/sagarjha0712/cpp-basics/tree/master/4275-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -194,4 +196,5 @@
 |  |
 | ------- |
 | [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/sagarjha0712/cpp-basics/tree/master/4275-traffic-signal-color) |
 <!---LeetCode Topics End-->
