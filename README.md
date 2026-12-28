@@ -36,6 +36,7 @@
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/sagarjha0712/cpp-basics/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/sagarjha0712/cpp-basics/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/sagarjha0712/cpp-basics/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -197,4 +198,8 @@
 | ------- |
 | [4212-toggle-light-bulbs](https://github.com/sagarjha0712/cpp-basics/tree/master/4212-toggle-light-bulbs) |
 | [4275-traffic-signal-color](https://github.com/sagarjha0712/cpp-basics/tree/master/4275-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/sagarjha0712/cpp-basics/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
