@@ -57,6 +57,7 @@
 | [0075-sort-colors](https://github.com/sagarjha0712/cpp-basics/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/sagarjha0712/cpp-basics/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sagarjha0712/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/sagarjha0712/cpp-basics/tree/master/0392-is-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -117,6 +118,7 @@
 | [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/sagarjha0712/cpp-basics/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/sagarjha0712/cpp-basics/tree/master/0392-is-subsequence) |
 | [2340-total-appeal-of-a-string](https://github.com/sagarjha0712/cpp-basics/tree/master/2340-total-appeal-of-a-string) |
 ## Greedy
 |  |
@@ -148,6 +150,7 @@
 | [0008-string-to-integer-atoi](https://github.com/sagarjha0712/cpp-basics/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/sagarjha0712/cpp-basics/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/0022-generate-parentheses) |
+| [0392-is-subsequence](https://github.com/sagarjha0712/cpp-basics/tree/master/0392-is-subsequence) |
 | [1078-remove-outermost-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sagarjha0712/cpp-basics/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/sagarjha0712/cpp-basics/tree/master/1890-sum-of-beauty-of-all-substrings) |
