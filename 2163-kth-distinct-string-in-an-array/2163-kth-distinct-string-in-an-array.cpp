@@ -4,7 +4,6 @@ public:
         int n=arr.size();
         unordered_map<string,int>freq;
 
-
         for (auto it:arr) {
             freq[it]++;
         }
@@ -17,7 +16,6 @@ public:
                 }
             }
         }
-
         return "";
         
         
